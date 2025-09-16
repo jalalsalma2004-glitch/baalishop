@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <base target="_self">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium Netflix Accounts - Affordable Streaming Solutions</title>
+    <meta name="description" content="Get premium Netflix accounts at unbeatable prices. Enjoy unlimited streaming with high-quality accounts that work perfectly.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#E50914",
+                        secondary: "#221F1F",
+                        accent: "#F5F5F1"
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="min-h-screen bg-gray-900 text-white">
+    <!-- Header -->
+    <header class="bg-secondary shadow-lg sticky top-0 z-50">
+        <nav class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <div class="flex items-center">
+                <h1 class="text-2xl font-bold text-primary">Baali<span class="text-accent">Shop</span></h1>
+            </div>
+            
+            <div class="hidden md:flex space-x-8">
+                <a href="#plans" class="text-gray-300 hover:text-primary transition-colors">Plans</a>
+                <a href="#features" class="text-gray-300 hover:text-primary transition-colors">Features</a>
+                <a href="#how-it-works" class="text-gray-300 hover:text-primary transition-colors">How It Works</a>
+                <a href="#faq" class="text-gray-300 hover:text-primary transition-colors">FAQ</a>
+            </div>
+            
+            <button class="md:hidden text-gray-300">
+                <i class="fas fa-bars text-xl"></i>
+            </button>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="container mx-auto px-4 py-16 md:py-24">
+        <div class="flex flex-col md:flex-row items-center">
+            <div class="md:w-1/2 mb-10 md:mb-0">
+                <h2 class="text-4xl md:text-5xl font-bold mb-6">
+                    Premium Netflix Accounts
+                    <span class="text-primary block">Unbeatable Prices</span>
+                </h2>
+                <p class="text-gray-300 text-lg mb-8">
+                    Get instant access to premium Netflix accounts with 4K streaming, multiple screens, and all the latest features. 
+                    No contracts, no hidden fees.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <a href="#plans" class="bg-primary hover:bg-red-700 font-semibold py-3 px-8 rounded-lg transition-colors text-center">
+                        View Plans
+                    </a>
+                    <a href="#features" class="border border-primary text-primary hover:bg-primary hover:text-white font-semibold py-3 px-8 rounded-colors text-center">
+                        Learn More
+                    </a>
+                </div>
+            </div>
+            
+            <div class="md:w-1/2 flex justify-center">
+                <img 
+                    src="https://picsum.photos/500/400?random=10" 
+                    alt="Netflix streaming on multiple devices" 
+                    class="rounded-xl shadow-xl"
+                    loading="lazy"
+                />
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="bg-secondary py-16">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12">Why Choose Our Netflix Accounts?</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="text-center p-6 rounded-lg bg-gray-800">
+                    <div class="w-16 h-16 bg-primary rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-tv text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">4K Ultra HD Streaming</h3>
+                    <p class="text-gray-300">Enjoy your favorite shows and movies in stunning 4K resolution</p>
+                </div>
+                
+                <div class="text-center p-6 rounded-lg bg-gray-800">
+                    <div class="w-16 h-16 bg-primary rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-users text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Multiple Screens</h3>
+                    <p class="text-gray-300">Watch on multiple devices simultaneously with family and friends</p>
+                </div>
+                
+                <div class="text-center p-6 rounded-lg bg-gray-800">
+                    <div class="w-16 h-16 bg-primary rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-download text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Download & Watch</h3>
+                    <p class="text-gray-300">Download content for offline viewing anywhere, anytime</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Plans -->
+    <section id="plans" class="py-16 bg-gray-800">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-4">Choose Your Plan</h2>
+            <p class="text-gray-300 text-center mb-12">Affordable pricing for premium Netflix accounts</p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Basic Plan -->
+                 <div class="bg-secondary rounded-xl shadow-lg overflow-hidden transform hover:scale-105 transition-transform">
+                    <div class="p-8 text-center">
+                        <div class="w-20 h-20 bg-gray-700 rounded-full flex items-center justify-center mx-auto mb-6">
+                            <i class="fas fa-tv text-primary text-3xl"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-4">Basic Plan</h3>
+                        <div class="text-4xl font-bold text-primary mb-6">38 DH</div>
+                        <p class="text-gray-300 mb-8">Perfect for individual users</p>
+                        
+                        <ul class="text-left space-y-3 mb-8">
+                            <li class="flex items-center">
+                                <i class="fas fa-check text-green-500 mr-3"></i>
+                                <span>1 Screen at a time</span>
+                            </li>
+                            <li class="flex items-center">
+                                <i class="fas fa-check text-green-500 mr-3"></i>
+                                <span>HD Streaming</span>
+                            </li>
+                            <li class="flex items-center">
+                                <i class="fas fa-check text-green-500 mr-3"></i>
+                                <span>30 Days Warranty</span>
+                            </li>
+                            <li class="flex items-center">
+                                <i class="fas fa-check text-green-500 mr-3"></i>
+                                <span>Instant Delivery</span>
+                            </li>
+                        </ul>
+                        
+                        <a href="https://wa.me/212636304132?text=Hello%2C%20I%20want%20to%20buy%20the%20Basic%20Plan" 
+   target="_blank"
+   class="w-full bg-gray-700 hover:bg-primary text-white font-semibold py-3 px-8 rounded-lg transition-colors block text-center">
+  Select Plan
+                    </a>
+                    </div>
+                </div>
+                
+                <!-- Standard Plan -->
+                <div class="bg-secondary rounded-xl shadow-lg overflow-hidden transform hover:scale-105 transition-transform border-2 border-primary">
+                    <div class="p-8 text-center">
+                        <div class="w-20 h-20 bg-primary rounded-full flex items-center justify-center mx-auto mb-6">
+                            <i class="fas fa-star text-white text-3xl"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-4">Standard Plan</h3>
+                        <div class="text-4xl font-bold text-primary mb-6">87 DH</div>
+                        <p class="text-gray-300 mb-8">Most Popular Choice</p>
+                        
+                        <ul class="text-left space-y-3 mb-8">
+                            <li class="flex items-center">
+                                <i class="fas fa-check text-green-500 mr-3"></i>
+                                <span>2 Screens simultaneously</span>
+                            </li>
+                            <li class="flex items-center">
+                                <i class="fas fa-check text-green-500 mr-3"></i>
+                                <span>Full HD Streaming</span>
+                            </li>
+                            <li class="flex items-center">
+                                <i class="fas fa-check text-green-500 mr-3"></i>
+                                <span>90 Days Warranty</span>
+                            </li>
+                            <li class="flex items-center">
+                                <i class="fas fa-check text-green-500 mr-3"></i>
+                                <span>Instant Delivery</span>
+                            </li>
+                        </ul>
+                        
+                        <a href="https://wa.me/212636304132?text=Hello%2C%20I%20want%20to%20buy%20the%20Basic%20Plan" 
+   target="_blank"
+   class="w-full bg-gray-700 hover:bg-primary text-white font-semibold py-3 px-8 rounded-lg transition-colors block text-center">
+  Select Plan
+                    </a>
+                    </div>
+                </div>
+                
+                <!-- Premium Plan -->
+                <div class="bg-secondary rounded-xl shadow-lg overflow-hidden transform hover:scale-105 transition-transform">
+                    <div class="p-8 text-center">
+                        <div class="w-20 h-20 bg-gray-700 rounded-full flex items-center justify-center mx-auto mb-6">
+                            <i class="fas fa-crown text-primary text-3xl"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-4">Premium Plan</h3>
+                        <div class="text-4xl font-bold text-primary mb-6">159 DH</div>
+                        <p class="text-gray-300 mb-8">Ultimate Streaming Experience</p>
+                        
+                        <ul class="text-left space-y-3 mb-8">
+                            <li class="flex items-center">
+                                <i class="fas fa-check text-green-500 mr-3"></i>
+                                <span>4 Screens simultaneously</span>
+                            </li>
+                            <li class="flex items-center">
+                                <i class="fas fa-check text-green-500 mr-3"></i>
+                                <span>4K Ultra HD Streaming</span>
+                            </li>
+                            <li class="flex items-center">
+                                <i class="fas fa-check text-green-500 mr-3"></i>
+                                <span>90180 Days Warranty</span>
+                            </li>
+                            <li class="flex items-center">
+                                <i class="fas fa-check text-green-500 mr-3"></i>
+                                <span>Instant Delivery</span>
+                            </li>
+                        </ul>
+                        
+                        <a href="https://wa.me/212636304132?text=Hello%2C%20I%20want%20to%20buy%20the%20Basic%20Plan" 
+   target="_blank"
+   class="w-full bg-gray-700 hover:bg-primary text-white font-semibold py-3 px-8 rounded-lg transition-colors block text-center">
+  Select Plan
+                    </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- How It Works -->
+    <section id="how-it-works" class="py-16 bg-secondary">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12">How It Works</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-primary rounded-full flex items-center justify-center mx-auto mb-4 text-white text-xl font-bold">1</div>
+                    <h3 class="text-xl font-semibold mb-3">Choose Plan</h3>
+                    <p class="text-gray-300">Select the Netflix plan that fits your needs</p>
+                </div>
+                
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-primary rounded-full flex items-center justify-center mx-auto mb-4 text-white text-xl font-bold">2</div>
+                    <h3 class="text-xl font-semibold mb-3">Make Payment</h3>
+                    <p class="text-gray-300">Complete your secure payment</p>
+                </div>
+                
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-primary rounded-full flex items-center justify-center mx-auto mb-4 text-white text-xl font-bold">3</div>
+                    <h3 class="text-xl font-semibold mb-3">Receive Account</h3>
+                    <p class="text-gray-300">Get your account details instantly</p>
+                </div>
+                
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-primary rounded-full flex items-center justify-center mx-auto mb-4 text-white text-xl font-bold">4</div>
+                    <h3 class="text-xl font-semibold mb-3">Start Watching</h3>
+                    <p class="text-gray-300">Log in and enjoy unlimited streaming</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="py-16 bg-gray-800">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12">What Our Customers Say</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="bg-secondary p-6 rounded-lg shadow">
+                    <div class="flex items-center mb-4">
+                        <img src="https://picsum.photos/60?random=11" alt="Customer" class="w-12 h-12 rounded-full mr-4">
+                        <div>
+                            <h4 class="font-semibold">Mohammed A.</h4>
+                            <p class="text-gray-400">Casual Viewer</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-300">"Got my account within minutes of payment. The premium plan works perfectly with 4K streaming on all my devices!"</p>
+                </div>
+                
+                <div class="bg-secondary p-6 rounded-lg shadow">
+                    <div class="flex items-center mb-4">
+                        <img src="https://picsum.photos/60?random=12" alt="Customer" class="w-12 h-12 rounded-full mr-4">
+                        <div>
+                            <h4 class="font-semibold">Sarah K.</h4>
+                            <p class="text-gray-400">Family User</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-300">"The standard plan is perfect for our family. We can all watch different shows simultaneously without any issues."</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="py-16 bg-secondary">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12">Frequently Asked Questions</h2>
+            
+            <div class="max-w-3xl mx-auto space-y-6">
+                <div class="bg-gray-800 p-6 rounded-lg shadow">
+                    <h3 class="text-xl font-semibold mb-3">How quickly will I receive my account?</h3>
+                    <p class="text-gray-300">Accounts are delivered instantly after payment confirmation, typically within 5-15 minutes.</p>
+                </div>
+                
+                <div class="bg-gray-800 p-6 rounded-lg shadow">
+                    <h3 class="text-xl font-semibold mb-3">What payment methods do you accept?</h3>
+                    <p class="text-gray-300">We accept various payment methods including bank transfer, mobile payment, and other local options.</p>
+                </div>
+                
+                <div class="bg-gray-800 p-6 rounded-lg shadow">
+                    <h3 class="text-xl font-semibold mb-3">What happens if my account stops working?</h3>
+                    <p class="text-gray-300">All accounts come with warranty protection. If your account has issues during the warranty period, we'll replace it immediately.</p>
+                </div>
+                
+                <div class="bg-gray-800 p-6 rounded-lg shadow">
+                    <h3 class="text-xl font-semibold mb-3">Can I change my plan later?</h3>
+                    <p class="text-gray-300">Yes, you can upgrade to a higher plan at any time. Contact us for assistance with plan changes.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="py-16 bg-gray-800">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12">Need Help? Contact Us</h2>
+            
+            <div class="max-w-lg mx-auto bg-secondary p-8 rounded-lg shadow">
+                <form id="contactForm">
+                    <div class="mb-6">
+                        <label for="name" class="block text-gray-300 mb-2">Your Name</label>
+                        <input type="text" id="name" class="w-full px-4 py-2 bg-gray-700 border border-gray-600 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary text-white">
+                    </div>
+                    
+                    <div class="mb-6">
+                        <label for="email" class="block text-gray-300 mb-2">Email Address</label>
+                        <input type="email" id="email" class="w-full px-4 py-2 bg-gray-700 border border-gray-600 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary text-white">
+                    </div>
+                    
+                    <div class="mb-6">
+                        <label for="message" class="block text-gray-300 mb-2">Message</label>
+                        <textarea id="message" rows="4" class="w-full px-4 py-2 bg-gray-700 border border-gray-600 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary text-white"></textarea>
+                    </div>
+                    
+                    <a href="https://wa.me/212658772112?text=Hello%2C%20I%20want%20to%20buy%20the%20Basic%20Plan" 
+   target="_blank"
+   class="w-full bg-gray-700 hover:bg-primary text-white font-semibold py-3 px-8 rounded-lg transition-colors block text-center">
+  send Messages
+                </a>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold text-primary mb-4">baalishop</h3>
+                    <p class="text-gray-400">BaaliShop It provides you with outstanding Netflix accounts at reasonable prices.</p>
+                </div>
+                
+                <div>
+                    <h4 class="font-semibold text-white mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#plans" class="text-gray-400 hover:text-primary transition-colors">Plans</a></li>
+                        <li><a href="#features" class="text-gray-400 hover:text-primary transition-colors">Features</a></li>
+                        <li><a href="#how-it-works" class="text-gray-400 hover:text-primary transition-colors">How It Works</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-semibold text-white mb-4">Support</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#contact" class="text-gray-400 hover:text-primary transition-colors">Contact Us</a></li>
+                        <li><a href="#faq" class="text-gray-400 hover:text-primary transition-colors">FAQ</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-semibold text-white mb-4">Connect With Us</h4>
+                    <div class="flex space-x-4">
+<a href="https://wa.me/212636304132" target="_blank" class="text-gray-400 hover:text-white transition-colors">
+  <i class="fab fa-whatsapp"></i>
+</a>
+
+<a href="https://www.instagram.com/baalishop25" target="_blank" class="text-gray-400 hover:text-white transition-colors">
+  <i class="fab fa-instagram"></i>
+</a>                    </div>
+                </div>
+            </div>
+            
+           
